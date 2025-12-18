@@ -1,0 +1,182 @@
+:root {
+    --bg-color: #f4f4f7;
+    --text-main: #000000;
+    --text-sub: #555555;
+    --accent-blue: #0376ff;
+    /* Samsung Signature Blue */
+    --card-bg: rgba(255, 255, 255, 0.8);
+    --radius: 32px;
+    /* One UI Squircle feel */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Navigation */
+.samsung-nav {
+    position: sticky;
+    top: 0;
+    background: rgba(244, 244, 247, 0.8);
+    backdrop-filter: blur(20px);
+    z-index: 1000;
+    padding: 20px 0;
+}
+
+.nav-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--accent-blue);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.6;
+}
+
+/* Hero Section */
+.hero-section {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    color: var(--text-sub);
+    font-size: 1.2rem;
+}
+
+/* Grid & Cards */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px 100px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.glass-card {
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius);
+    padding: 40px;
+    transition: transform 0.4s cubic-bezier(0.2, 0, 0.2, 1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.glass-card:hover {
+    transform: translateY(-10px);
+}
+
+.featured {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #ffffff 0%, #e6f2ff 100%);
+}
+
+.badge {
+    background: var(--text-main);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.category {
+    color: var(--accent-blue);
+    font-weight: 700;
+    font-size: 0.8rem;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.cta-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--accent-blue);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Footer */
+.samsung-footer {
+    text-align: center;
+    padding: 60px;
+    color: var(--text-sub);
+    font-size: 0.8rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .featured {
+        grid-column: span 1;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    /* Simplified for demo */
+}
